@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/sasshin/@tumbleweed.jp
-DTSTAMP:20261206T063353Z
+DTSTAMP:20261213T122424Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270301
 SUMMARY:刷新
@@ -15,7 +15,7 @@ URL:https://tumbleweed.jp/event/sasshin/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/double/@tumbleweed.jp
-DTSTAMP:20261206T063353Z
+DTSTAMP:20261213T122424Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261214
 SUMMARY:W - ダブる - 【リバイバル】
@@ -25,7 +25,7 @@ URL:https://tumbleweed.jp/event/double/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/xmas26/@tumbleweed.jp
-DTSTAMP:20261206T063353Z
+DTSTAMP:20261213T122424Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270118
 SUMMARY:メリー・パニック・ クリスマス！
@@ -35,7 +35,7 @@ URL:https://tumbleweed.jp/event/xmas26/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/zombie-labo/@tumbleweed.jp
-DTSTAMP:20261206T063353Z
+DTSTAMP:20261213T122424Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270201
 SUMMARY:ゾンビラボからの生還 【リバイバル】
@@ -45,7 +45,7 @@ URL:https://tumbleweed.jp/event/zombie-labo/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/zombie-tower/@tumbleweed.jp
-DTSTAMP:20261206T063353Z
+DTSTAMP:20261213T122424Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270215
 SUMMARY:ゾンビタワーからの生還 【リバイバル】
@@ -55,7 +55,7 @@ URL:https://tumbleweed.jp/event/zombie-tower/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/tondemo-mansion/@tumbleweed.jp
-DTSTAMP:20261206T063353Z
+DTSTAMP:20261213T122424Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20270301
 SUMMARY:トンデモ マンションと 奇想天外 ルームツアー
@@ -65,7 +65,7 @@ URL:https://tumbleweed.jp/event/tondemo-mansion/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/nazomamirex/@tumbleweed.jp
-DTSTAMP:20261206T063353Z
+DTSTAMP:20261213T122424Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20270405
 SUMMARY:謎まみれX
@@ -75,7 +75,7 @@ URL:https://tumbleweed.jp/event/nazomamirex/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/totte/@tumbleweed.jp
-DTSTAMP:20261206T063353Z
+DTSTAMP:20261213T122424Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20270405
 SUMMARY:TOTTE!
