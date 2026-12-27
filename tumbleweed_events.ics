@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/sasshin/@tumbleweed.jp
-DTSTAMP:20261220T041219Z
+DTSTAMP:20261227T045457Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270301
 SUMMARY:刷新
@@ -15,7 +15,7 @@ URL:https://tumbleweed.jp/event/sasshin/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/zombie-prison/@tumbleweed.jp
-DTSTAMP:20261220T041219Z
+DTSTAMP:20261227T045457Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270517
 SUMMARY:ゾンビプリズン からの生還
@@ -25,7 +25,7 @@ URL:https://tumbleweed.jp/event/zombie-prison/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/xmas26/@tumbleweed.jp
-DTSTAMP:20261220T041219Z
+DTSTAMP:20261227T045457Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270118
 SUMMARY:メリー・パニック・ クリスマス！
@@ -35,7 +35,7 @@ URL:https://tumbleweed.jp/event/xmas26/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/zombie-labo/@tumbleweed.jp
-DTSTAMP:20261220T041219Z
+DTSTAMP:20261227T045457Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270201
 SUMMARY:ゾンビラボからの生還 【リバイバル】
@@ -45,7 +45,7 @@ URL:https://tumbleweed.jp/event/zombie-labo/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/zombie-tower/@tumbleweed.jp
-DTSTAMP:20261220T041219Z
+DTSTAMP:20261227T045457Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270215
 SUMMARY:ゾンビタワーからの生還 【リバイバル】
@@ -55,9 +55,9 @@ URL:https://tumbleweed.jp/event/zombie-tower/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/tondemo-mansion/@tumbleweed.jp
-DTSTAMP:20261220T041219Z
+DTSTAMP:20261227T045457Z
 DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270329
 SUMMARY:トンデモ マンションと 奇想天外 ルームツアー
 LOCATION:ヒラメカ下北沢
 DESCRIPTION:店舗：ヒラメカ下北沢\n公演ページ：https://tumbleweed.jp/event/tondemo-mansion/
@@ -65,7 +65,7 @@ URL:https://tumbleweed.jp/event/tondemo-mansion/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/nazomamirex/@tumbleweed.jp
-DTSTAMP:20261220T041219Z
+DTSTAMP:20261227T045457Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20270405
 SUMMARY:謎まみれX
@@ -75,7 +75,7 @@ URL:https://tumbleweed.jp/event/nazomamirex/
 END:VEVENT
 BEGIN:VEVENT
 UID:https://tumbleweed.jp/event/totte/@tumbleweed.jp
-DTSTAMP:20261220T041219Z
+DTSTAMP:20261227T045457Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20270405
 SUMMARY:TOTTE!
